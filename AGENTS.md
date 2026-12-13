@@ -5,8 +5,8 @@ in this repository. Read this file, then `NOTES.md`, before changing
 anything. The family's plan and the next tasks are in
 `tefitzco-calc/docs/ROADMAP.md`.
 
-- **Site:** not deployed. No GitHub repository yet (no `origin`). Note: https://tefitzco.com is already live, served by another project (`tefitzco-com`), not by this repository
-- **Repository:** none yet (local only)
+- **Site:** not deployed. Note: https://tefitzco.com is already live, served by another project (`tefitzco-com`), not by this repository
+- **Repository:** https://github.com/tudorel-gps/tefitzco-hub
 
 ## What it does
 

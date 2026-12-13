@@ -58,8 +58,9 @@ npm run preview
   TypeScript, a hand-built SVG, system fonts.
 - **Preferences** (language, theme) are the only stored data, in
   `localStorage` under `tefitzco-hub:prefs`.
-- **No deployment URL was invented.** The GitHub footer links to the author
-  profile because there is no public repository for the hub.
+- **No deployment URL was invented.** The GitHub footer links to the
+  repository, https://github.com/tudorel-gps/tefitzco-hub (public since 13 December 2026). The hub is not
+  deployed: https://tefitzco.com is served by another project.
 
 ## Verified
 
