@@ -13,13 +13,15 @@
         "en": "It does not plot files and does not handle measurements.",
         "ro": "Nu face grafice din fișiere și nu se ocupă de măsurători."
       },
-      "seeAlso": ["lab"]
+      "seeAlso": [
+        "lab"
+      ]
     },
     {
       "id": "lab",
       "name": "Lab Data Plotter",
       "url": "https://lab.tefitzco.com",
-      "status": "soon",
+      "status": "live",
       "role": {
         "en": "Measurement analysis: table, regression with uncertainties, plot, millimetre-paper guide.",
         "ro": "Analizezi măsurători: tabel, regresie cu incertitudini, grafic, ghid pentru hârtie milimetrică."
@@ -28,13 +30,16 @@
         "en": "It does not read simulation files.",
         "ro": "Nu citește fișiere de simulare."
       },
-      "seeAlso": ["plot", "calc"]
+      "seeAlso": [
+        "plot",
+        "calc"
+      ]
     },
     {
       "id": "plot",
-      "name": "LTspice Plot",
+      "name": "Tefitzco Plot",
       "url": "https://plot.tefitzco.com",
-      "status": "soon",
+      "status": "live",
       "role": {
         "en": "Simulation presentation: LTspice files into report-ready plots.",
         "ro": "Prezinți simulări: fișiere LTspice în grafice gata pentru raport."
@@ -43,7 +48,10 @@
         "en": "It does not fit measured data.",
         "ro": "Nu face regresii pe măsurători."
       },
-      "seeAlso": ["filters", "lab"]
+      "seeAlso": [
+        "filters",
+        "lab"
+      ]
     },
     {
       "id": "filters",
@@ -58,7 +66,24 @@
         "en": "It does not simulate whole circuits.",
         "ro": "Nu simulează circuite întregi."
       },
-      "seeAlso": ["plot"]
+      "seeAlso": [
+        "plot"
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Tefitzco Signal",
+      "url": null,
+      "status": "soon",
+      "role": {
+        "en": "In development; the description will be added when it is published.",
+        "ro": "În lucru; descrierea va fi adăugată la publicare."
+      },
+      "notDo": {
+        "en": "Not published yet.",
+        "ro": "Nu este publicat încă."
+      },
+      "seeAlso": []
     }
   ]
 }

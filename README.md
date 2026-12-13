@@ -11,8 +11,9 @@ The list lives in one place: [`src/data/tools.json`](src/data/tools.json).
 The home page renders it, with status and "see also" links.
 
 - **Tefitzco Calc** - live at <https://calc.tefitzco.com>.
-- **Lab Data Plotter**, **LTspice Plot** and **Filter Studio** - coming soon,
-  not linked yet.
+- **Lab Data Plotter** - live at <https://lab.tefitzco.com>.
+- **Tefitzco Plot** - live at <https://plot.tefitzco.com>.
+- **Filter Studio** and **Tefitzco Signal** - coming soon, not linked yet.
 
 ## How the tools connect
 

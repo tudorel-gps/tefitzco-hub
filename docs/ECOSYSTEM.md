@@ -8,10 +8,11 @@ same English/Romanian interface and the MIT license.
 
 | Tool | Status | What it does | What it does not do |
 | --- | --- | --- | --- |
-| **Tefitzco Calc** (`calc`) | Live | Calculations: formulas, units, complex numbers, uncertainty. | It does not plot files and does not handle measurements. |
-| **Lab Data Plotter** (`lab`) | Coming soon | Measurement analysis: table, regression with uncertainties, plot, millimetre-paper guide. | It does not read simulation files. |
-| **LTspice Plot** (`plot`) | Coming soon | Simulation presentation: LTspice files into report-ready plots. | It does not fit measured data. |
-| **Filter Studio** (`filters`) | Coming soon | Filter design: component values and the frequency response. | It does not simulate whole circuits. |
+| **Tefitzco Calc** (`calc`) | Live: calc.tefitzco.com | Calculations: formulas, units, complex numbers, uncertainty. | It does not plot files and does not handle measurements. |
+| **Lab Data Plotter** (`lab`) | Live: lab.tefitzco.com | Measurement analysis: table, regression with uncertainties, plot, millimetre-paper guide. | It does not read simulation files. |
+| **Tefitzco Plot** (`plot`) | Live: plot.tefitzco.com | Simulation presentation: LTspice files into report-ready plots. | It does not fit measured data. |
+| **Filter Studio** (`filters`) | Coming soon (audited, not deployed) | Filter design: component values and the frequency response. | It does not simulate whole circuits. |
+| **Tefitzco Signal** (`signal`) | Coming soon | In development; not described here yet. | — |
 
 The canonical list, with both languages and the "see also" links, is
 [`src/data/tools.json`](../src/data/tools.json). Update that file first; this
@@ -36,9 +37,12 @@ The home page draws this flow as an SVG.
 
 1. **One job per tool.** If a feature belongs to another step of the chain,
    it goes there.
-2. **The link is CSV.** UTF-8, comma separated, dot decimals, one header row
-   with units in the column names (for example
-   `frequency_hz,magnitude_db,phase_deg`). No hidden state between tools.
+2. **The link is CSV**, in the one format described in
+   [tefitzco-calc `docs/CSV-FORMAT.md`](https://github.com/tudorel-gps/tefitzco-calc/blob/main/docs/CSV-FORMAT.md):
+   UTF-8, comma separated, dot decimals, `#` comments above one header row
+   whose cells are `name [unit]` (dB goes in the name with an empty unit),
+   for example `frequency [Hz],gain dB [],phase [deg]`. No hidden state
+   between tools.
 3. **"See also" links** connect neighbouring tools. They are stored in
    `seeAlso` and kept symmetric: if A links B, B links A.
 4. **The same look and the same license.** The shared palette, header and

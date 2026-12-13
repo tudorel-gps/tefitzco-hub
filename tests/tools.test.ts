@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { FLOW, TOOLS, TOOL_BY_ID, flowNodes, publicUrl } from '../src/tools';
 
 describe('tool list', () => {
-  it('has the four tools with unique ids', () => {
-    expect(TOOLS.map((tool) => tool.id).sort()).toEqual(['calc', 'filters', 'lab', 'plot']);
+  it('has the five tools with unique ids', () => {
+    expect(TOOLS.map((tool) => tool.id).sort()).toEqual(['calc', 'filters', 'lab', 'plot', 'signal']);
     expect(new Set(TOOLS.map((tool) => tool.id)).size).toBe(TOOLS.length);
   });
 
@@ -35,6 +35,17 @@ describe('tool list', () => {
         expect(publicUrl(tool), tool.id).toBeNull();
       }
     }
+  });
+
+  it('links the live tools to their subdomains; filters and signal are not live yet', () => {
+    const status = Object.fromEntries(TOOLS.map((tool) => [tool.id, [tool.status, tool.url]]));
+    expect(status).toEqual({
+      calc: ['live', 'https://calc.tefitzco.com'],
+      lab: ['live', 'https://lab.tefitzco.com'],
+      plot: ['live', 'https://plot.tefitzco.com'],
+      filters: ['soon', null],
+      signal: ['soon', null],
+    });
   });
 
   it('draws the documented flow through LTspice', () => {
