@@ -1,0 +1,64 @@
+{
+  "tools": [
+    {
+      "id": "calc",
+      "name": "Tefitzco Calc",
+      "url": "https://calc.tefitzco.com",
+      "status": "live",
+      "role": {
+        "en": "Engineering calculations: formulas, units, complex numbers, uncertainty.",
+        "ro": "Calculezi: formule, unități, numere complexe, incertitudini."
+      },
+      "notDo": {
+        "en": "It does not plot files and does not handle measurements.",
+        "ro": "Nu face grafice din fișiere și nu se ocupă de măsurători."
+      },
+      "seeAlso": ["lab"]
+    },
+    {
+      "id": "lab",
+      "name": "Lab Data Plotter",
+      "url": "https://lab.tefitzco.com",
+      "status": "soon",
+      "role": {
+        "en": "Measurement analysis: table, regression with uncertainties, plot, millimetre-paper guide.",
+        "ro": "Analizezi măsurători: tabel, regresie cu incertitudini, grafic, ghid pentru hârtie milimetrică."
+      },
+      "notDo": {
+        "en": "It does not read simulation files.",
+        "ro": "Nu citește fișiere de simulare."
+      },
+      "seeAlso": ["plot", "calc"]
+    },
+    {
+      "id": "plot",
+      "name": "LTspice Plot",
+      "url": "https://plot.tefitzco.com",
+      "status": "soon",
+      "role": {
+        "en": "Simulation presentation: LTspice files into report-ready plots.",
+        "ro": "Prezinți simulări: fișiere LTspice în grafice gata pentru raport."
+      },
+      "notDo": {
+        "en": "It does not fit measured data.",
+        "ro": "Nu face regresii pe măsurători."
+      },
+      "seeAlso": ["filters", "lab"]
+    },
+    {
+      "id": "filters",
+      "name": "Filter Studio",
+      "url": null,
+      "status": "soon",
+      "role": {
+        "en": "Filter design: component values and the frequency response.",
+        "ro": "Proiectezi filtre: valori de componente, răspuns în frecvență."
+      },
+      "notDo": {
+        "en": "It does not simulate whole circuits.",
+        "ro": "Nu simulează circuite întregi."
+      },
+      "seeAlso": ["plot"]
+    }
+  ]
+}

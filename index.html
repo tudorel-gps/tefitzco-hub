@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tefitzco: free, open-source tools for engineers and students. What each tool does and how they connect."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Tefitzco · tools for engineers and students</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#content" data-i18n="skip">Skip to the content</a>
+
+    <header class="bar">
+      <a class="brand" href="./">Tefitzco</a>
+      <nav class="toolbar" aria-label="Menu" data-i18n-label="menu">
+        <label>
+          <span data-i18n="theme">Theme</span>
+          <select id="theme">
+            <option value="auto" data-i18n="themeAuto">Same as system</option>
+            <option value="light" data-i18n="themeLight">Light</option>
+            <option value="dark" data-i18n="themeDark">Dark</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="language">Language</span>
+          <select id="lang">
+            <option value="en" lang="en">English</option>
+            <option value="ro" lang="ro">Română</option>
+          </select>
+        </label>
+      </nav>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section class="hero" aria-labelledby="mission">
+        <p class="eyebrow">Tefitzco</p>
+        <h1 id="mission" data-i18n="mission">Free, open-source tools for engineers and students</h1>
+        <p class="lead" data-i18n="lead">Small tools that each do one job and pass data to each other as CSV.</p>
+      </section>
+
+      <section class="block" aria-labelledby="tools-heading">
+        <div class="block-head">
+          <h2 id="tools-heading" data-i18n="toolsHeading">Tools</h2>
+          <p class="muted" data-i18n="noteSoon">Tools marked “coming soon” are not linked yet.</p>
+        </div>
+        <ul id="tool-list" class="tool-grid"></ul>
+      </section>
+
+      <section class="block" aria-labelledby="flow-heading">
+        <h2 id="flow-heading" data-i18n="flowHeading">How the tools connect</h2>
+        <p class="lead small" data-i18n="flowIntro">
+          One path through the family: design a filter, simulate it, plot it, analyse the measurements, then calculate.
+        </p>
+
+        <figure class="flow-figure">
+          <div id="flow-svg" class="flow-wrap"></div>
+          <figcaption class="muted" data-i18n="flowCaption">Each hand-off is a CSV file.</figcaption>
+        </figure>
+
+        <h3 data-i18n="rulesHeading">Rules</h3>
+        <ul class="rules">
+          <li data-i18n="ruleOneJob">One job per tool: each tool does one thing well.</li>
+          <li data-i18n="ruleCsv">The link is made through CSV: one tool’s export is the next tool’s input.</li>
+          <li data-i18n="ruleSeeAlso">“See also” links connect neighbouring tools.</li>
+          <li data-i18n="ruleSame">The same look and the same license (MIT) across the family.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        <span data-i18n="footerMadeBy">Made by Tefitzco</span> ·
+        <a href="mailto:contact@tefitzco.com">contact@tefitzco.com</a> ·
+        <a id="github-link" href="https://github.com/tudorel-gps" rel="noopener" data-i18n="footerSource">Source code on GitHub</a> ·
+        <span data-i18n="footerLicense">MIT license</span>
+      </p>
+      <p data-i18n="footerPrivacy">No tracking, no cookies: everything runs in your browser.</p>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
