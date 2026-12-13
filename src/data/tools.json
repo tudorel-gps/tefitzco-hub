@@ -32,7 +32,8 @@
       },
       "seeAlso": [
         "plot",
-        "calc"
+        "calc",
+        "filters"
       ]
     },
     {
@@ -67,7 +68,8 @@
         "ro": "Nu simulează circuite întregi."
       },
       "seeAlso": [
-        "plot"
+        "plot",
+        "lab"
       ]
     },
     {

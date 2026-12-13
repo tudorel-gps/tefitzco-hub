@@ -1,0 +1,5 @@
+Third-party licenses
+
+The Tefitzco hub bundles no third-party code: it has no runtime
+dependencies. Vite, TypeScript, Vitest and oxlint are used to build and
+test it and are not shipped.
